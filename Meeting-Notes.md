@@ -15,3 +15,15 @@
 ## Schedule next meeting
 - Tuesday 5/14 at 4pm: Ryan will be unavailable
 ## Debrief
+- They have alternate image(s) for the collection. They'll wait to see what we have and possibly suggest it
+- Want to start scoping the next project
+- Added "Rights field not appearing..." to goals prior to next meeting
+- Added "Search issue (missing on Staging, present on Production)" to goals prior to next meeting
+- "Harvest schedule": blocked by Bates CSV
+  - CSV & image import process should be idempotent & automated. If there are errors, we should be able to fix and run again
+  - Do we have time remaining to handle this into September
+  - This will help them understand how they're spending NEH money
+  - OAI data is fully automated already, but the images will still be in the "inbox" folders on S3
+    - The image conversion should be the same as the CSV image conversion process
+  - I feel like we need to get this very automated so that it's 30 mins or less for each pull of (all oai) + (1 csv)
+  - Margaret suggests that the NEH budget could finalize/streamline the automation of new data (e.g. everything but the web interface)
