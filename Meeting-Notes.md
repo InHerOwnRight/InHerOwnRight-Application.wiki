@@ -9,6 +9,8 @@
 - Work out any kinks in collection level record changes
 - Import new Bates CSV (https://www.pivotaltracker.com/story/show/165726385) and process related images (https://www.pivotaltracker.com/story/show/165726376)
 - Rights field not appearing on HSP records (from csv) (search "Logan") (https://www.pivotaltracker.com/story/show/165383455)
+- Search issue (missing on Staging, present on Production): https://www.pivotaltracker.com/story/show/165855983
 ## Anything else?
 ## Schedule next meeting
+- Tuesday 5/14 at 4pm: Ryan will be unavailable
 ## Debrief
