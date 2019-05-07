@@ -8,6 +8,7 @@
 - Re-import images on staging, so Margaret/Kat can check for missing a126_b01f18_001 image (https://www.pivotaltracker.com/story/show/163926856)
 - Work out any kinks in collection level record changes
 - Import new Bates CSV (https://www.pivotaltracker.com/story/show/165726385) and process related images (https://www.pivotaltracker.com/story/show/165726376)
+- Rights field not appearing on HSP records (from csv) (search "Logan") (https://www.pivotaltracker.com/story/show/165383455)
 ## Anything else?
 ## Schedule next meeting
 ## Debrief
