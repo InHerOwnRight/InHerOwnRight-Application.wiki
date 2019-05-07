@@ -13,7 +13,7 @@
 - Bates CSV is blocking our ability to estimate how long it will take to import new data in the future
 ## Anything else?
 ## Schedule next meeting
-- Tuesday 5/14 at 4pm: Ryan will be unavailable
+- Tuesday 5/14 at 4pm
 ## Debrief
 - They have alternate image(s) for the collection. They'll wait to see what we have and possibly suggest it
 - Want to start scoping the next project
