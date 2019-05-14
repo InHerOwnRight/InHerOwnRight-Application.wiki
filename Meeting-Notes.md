@@ -1,3 +1,18 @@
+# Weekly Meeting (2019-05-014 - W20)
+## Budget status
+## Accomplished since last meeting
+- Added scrolling for facets (https://www.pivotaltracker.com/story/show/165548091)
+- Corrected bug with "rights" not displaying on HSP2 records (https://www.pivotaltracker.com/story/show/165383455)
+## Goals prior to next meeting, blockers
+- Re-import images on staging, so Margaret/Kat can check for missing a126_b01f18_001 image (https://www.pivotaltracker.com/story/show/163926856)
+- Work out any kinks in collection level record changes
+- Import new Bates CSV (https://www.pivotaltracker.com/story/show/165726385) and process related images (https://www.pivotaltracker.com/story/show/165726376)
+- Search issue (missing on Staging, present on Production): https://www.pivotaltracker.com/story/show/165855983
+- Bates CSV is blocking our ability to estimate how long it will take to import new data in the future
+## Anything else?
+## Schedule next meeting
+## Debrief
+
 # Weekly Meeting (2019-05-07 - W19)
 ## Budget status
 ## Accomplished since last meeting
