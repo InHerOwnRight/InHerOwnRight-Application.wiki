@@ -1,4 +1,4 @@
-# Weekly Meeting (2019-05-014 - W20)
+# Weekly Meeting (2019-05-14 - W20)
 ## Budget status
 ## Accomplished since last meeting
 - Added scrolling for facets (https://www.pivotaltracker.com/story/show/165548091)
