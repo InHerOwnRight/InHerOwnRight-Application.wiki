@@ -11,6 +11,8 @@
 - Bates CSV is blocking our ability to estimate how long it will take to import new data in the future
 ## Anything else?
 ## Schedule next meeting
+- Next week: ask if we can go less-than-weekly
+- Next meeting Tuesday 5/21 4pm ET (Ryan in CA, but should be available)
 ## Debrief
 
 # Weekly Meeting (2019-05-07 - W19)
