@@ -8,6 +8,7 @@
 - Work out any kinks in collection level record changes
 - Search issue (missing on Staging, present on Production): https://www.pivotaltracker.com/story/show/165855983
 ## Anything else?
+- Next Harvest is planned for June 4
 ## Schedule next meeting
 - Ask if we can go less-than-weekly
 ## Debrief
