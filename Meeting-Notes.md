@@ -1,3 +1,17 @@
+# Weekly Meeting (2019-05-21 - W21)
+## Budget status
+## Accomplished since last meeting
+- Imported Bates CSV(https://www.pivotaltracker.com/story/show/165726385)
+- Processed Bates images and automated the image processing task(https://www.pivotaltracker.com/story/show/165726376)
+- Re-imported images on staging, so Margaret/Kat could check for missing a126_b01f18_001 image (https://www.pivotaltracker.com/story/show/163926856)
+## Goals prior to next meeting, blockers
+- Work out any kinks in collection level record changes
+- Search issue (missing on Staging, present on Production): https://www.pivotaltracker.com/story/show/165855983
+## Anything else?
+## Schedule next meeting
+- Ask if we can go less-than-weekly
+## Debrief
+
 # Weekly Meeting (2019-05-14 - W20)
 ## Budget status
 ## Accomplished since last meeting
