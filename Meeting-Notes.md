@@ -1,3 +1,20 @@
+# Weekly Meeting (2019-07-30 - W29)
+## Budget status
+## Accomplished since last meeting
+
+## Goals prior to next meeting, blockers
+- Correct nested folders within Swarthmore folder 
+- Move Swarthmore Inbox and Archive folders to top of the list
+- Process images in Inbox folders
+
+## Anything else?
+- Budget discussion after 8/13
+
+## Schedule next meeting
+- Thursday 8/8 4pm ET
+
+## Debrief
+
 # Weekly Meeting (2019-05-21 - W21)
 ## Budget status
 ## Accomplished since last meeting
