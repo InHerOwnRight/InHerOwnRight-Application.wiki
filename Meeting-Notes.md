@@ -1,3 +1,21 @@
+# Weekly Meeting (2019-08-15 - W33)
+
+## Budget status
+
+## Accomplished since last meeting
+- All Inbox images in Temple, Drexel and NARA have been processed/uploaded
+
+## Goals prior to next meeting, blockers
+- Run import task in staging again and generate list of any remaining missing images
+- Discuss using Ryan's machine for image processing to speed it up
+
+## Anything else?
+
+## Schedule next meeting
+We will schedule a budget meeting when Kat/Margaret know more
+
+## Debrief
+
 # Weekly Meeting (2019-07-30 - W29)
 ## Budget status
 ## Accomplished since last meeting
