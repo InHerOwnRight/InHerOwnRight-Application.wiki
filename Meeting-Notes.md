@@ -16,7 +16,7 @@ We will schedule a budget meeting when Kat/Margaret know more
 
 ## Debrief
 
-# Weekly Meeting (2019-07-30 - W29)
+# Weekly Meeting (2019-07-30 - W31)
 ## Budget status
 ## Accomplished since last meeting
 
