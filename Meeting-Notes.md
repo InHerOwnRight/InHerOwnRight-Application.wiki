@@ -9,6 +9,8 @@
 - Run import task in staging again and generate list of any remaining missing images
 - Discuss using Ryan's machine for image processing to speed it up
 
+## Forward-looking Questions
+
 ## Anything else?
 
 ## Schedule next meeting
