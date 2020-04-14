@@ -1,3 +1,22 @@
+# Weekly Meeting (2020-04-14 - W16)
+
+## Budget status
+Remaining: 140 hrs (pessimistic estimate)
+
+## Accomplished since last meeting
+- Ongoing work on Spotlight feature
+
+## Goals prior to next meeting, blockers
+- Complete Spotlight feature and deploy to staging
+- Deploy image processing feature to staging behind admin Spotlight login 
+
+## Forward-looking Questions
+
+## Anything else?
+
+## Schedule next meeting
+Tuesday, 4/21 at 3:30pm ET
+
 # Weekly Meeting (2019-08-15 - W33)
 
 ## Budget status
