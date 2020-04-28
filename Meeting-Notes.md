@@ -1,3 +1,26 @@
+# Weekly Meeting (2020-04-28 - W18)
+
+## Budget status
+Remaining: 75 hrs (pessimistic estimate)
+
+## Accomplished since last meeting
+- Rapid7 logging added to staging and production servers
+- Alter backend to better handle large API requests
+- Ongoing work on Spotlight feature
+- Ongoing work on Maps feature
+
+## Goals prior to next meeting, blockers
+- Complete Spotlight feature and deploy to staging
+- Complete Maps feature and deploy to staging
+- Deploy image processing feature to staging behind admin Spotlight login 
+
+## Forward-looking Questions
+
+## Anything else?
+
+## Schedule next meeting
+Tuesday, 5/5 at 3:30pm ET
+
 # Weekly Meeting (2020-04-14 - W16)
 
 ## Budget status
