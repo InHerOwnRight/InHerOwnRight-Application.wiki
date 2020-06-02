@@ -1,3 +1,23 @@
+# Weekly Meeting (2020-06-02 - W23)
+
+## Budget status
+Remaining: 50 hrs (if budget is 65k)
+
+## Accomplished since last meeting
+- Spotlight: removed permission errors on staging and working on updating to be compatible with Blacklight 7.8
+- Blacklight Maps: updating to new release that is compatible with Blacklight 7.8
+
+## Goals prior to next meeting, blockers
+- Complete Spotlight cleanup
+- Complete Maps feature and deploy to staging
+- Finish configuring Postmark for email
+
+## Forward-looking Questions
+
+## Anything else?
+- What is the budget? 65k or 70k?
+- Do we have an email yet to use for outgoing emails?
+
 # Weekly Meeting (2020-04-28 - W18)
 
 ## Budget status
