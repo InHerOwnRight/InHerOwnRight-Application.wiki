@@ -15,6 +15,7 @@ Remaining: 33 hrs
 ## Forward-looking Questions
 
 ## Anything else?
+- How attached are we to continuing to use Docker?
 
 ## Next Meeting
 - 6/30 at 3:30pm ET
