@@ -1,3 +1,24 @@
+# Weekly Meeting (2020-06-23 - W26)
+
+## Budget status
+Remaining: 33 hrs
+
+## Accomplished since last meeting
+- Spotlight:
+  - worked on fixing thumbnail/masthead uploads 
+  - worked on error with the date range facet
+- Finished configuring Postmark for email
+
+## Goals prior to next meeting, blockers
+- Complete Spotlight cleanup
+
+## Forward-looking Questions
+
+## Anything else?
+
+## Next Meeting
+- 6/30 at 3:30pm ET
+
 # Weekly Meeting (2020-06-02 - W23)
 
 ## Budget status
