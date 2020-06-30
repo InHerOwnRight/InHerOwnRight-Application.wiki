@@ -16,6 +16,7 @@ Remaining: 7 hrs
 
 ## Goals prior to next meeting, blockers
 - Complete Spotlight cleanup
+- Finish  automating OAI import
 
 ## Forward-looking Questions
 
