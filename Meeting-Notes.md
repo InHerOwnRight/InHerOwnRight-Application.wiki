@@ -1,7 +1,7 @@
 # Weekly Meeting (2020-06-30 - W27)
 
 ## Budget status
-Remaining: 7 hrs
+Remaining: 10 hrs
 
 ## Accomplished since last meeting
 - Spotlight:
