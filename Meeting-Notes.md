@@ -1,3 +1,30 @@
+# Weekly Meeting (2020-06-30 - W27)
+
+## Budget status
+Remaining: 7 hrs
+
+## Accomplished since last meeting
+- Spotlight:
+  - fixed thumbnail/masthead uploads
+  - worked on associating records correctly with exhibits
+  - worked on error with the date range facet
+- Collection updates
+- Investigated contributor behavior in Drexel records
+- Corrected bug in Contributing Institution
+- Indexed local identifier & added indentifier to search bar drop down
+- Worked on automating the OAI harvest process
+
+## Goals prior to next meeting, blockers
+- Complete Spotlight cleanup
+
+## Forward-looking Questions
+
+## Anything else?
+- We are closed this Friday for 4th of July
+
+## Next Meeting
+- 7/7/20 at 3:30pm ET
+
 # Weekly Meeting (2020-06-23 - W26)
 
 ## Budget status
