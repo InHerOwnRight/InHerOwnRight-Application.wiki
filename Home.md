@@ -136,9 +136,8 @@ _Note difference in fields used for geographic location: **dc:coverage** is used
 8. If the harvest is successful, you can view the resulting records by clicking the "View Records" link
 9. If you do not see the expected records see 
 
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Common Troubleshooting"). Did you generate a TOC? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+[See Troubleshooting missing images below for additional tips](wiki#troubleshooting-missing-images)
 
-[Common Troubleshooting](#heading=h.4itmjye3zc6a) below
 10. Conduct quality check - see Quality Control section below
 
 Notes for manual, back-end OAI harvest (not through website admin GUI):
