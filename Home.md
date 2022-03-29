@@ -168,12 +168,9 @@ Code regulating OAI harvest in application:
 
 #### CSV Harvest
 
-Institutions that do not have OAI-PMH capability create their metadata using our metadata template:
-
-
-
-* 
-    * Instructions are located in the second tab, along with a link to the 
+Institutions that do not have OAI-PMH capability create their metadata using the project metadata template:
+[Sample InHOR metadata template for NEH phase](https://docs.google.com/spreadsheets/d/1JzuL7zPskE5abhfItzgKVE4tSomIr9MYsd_-XT8duOQ/edit)
+* Instructions are located in the second tab, along with a link to the [Metadata Guidelines InHOR - NEH phase](https://docs.google.com/document/d/1RLbwdUrgIH-3YeZwhCxYSC5c4ll8q6-0_N99VwgpjEU/edit)
 
 **Note on Formatting:** Conversions from Google Sheets to Excel files to CSV files are known to cause formatting issues, particularly in the case of special characters and date formats. If contributors are creating metadata in Excel and then converting or pasting into a Google Sheet, they should be sure to paste as plain text and check formatting. The InHOR team member should also check formatting during the QC process, and should save as a CSV directly from Google Sheets and then upload the CSV directly to the website without intermediate steps in Excel, as outlined below.
 
@@ -193,30 +190,30 @@ Once the institution's metadata template is complete and QC'd, and the images co
     4. Download the sheet as a CSV, accepting the default naming (which will consist of the Google Sheet name that includes the institution name and the subsheet name that includes the upload date).
     5. Note on formatting: The downloaded CSV should not be opened and re-saved or edited further in Excel before upload to the website, as this may cause formatting issues. 
 3. Upload the CSV on the InHOR website
-    6. Log in to inherownright.org using an admin account
-    7. In the top right corner, mouse over the user name to see the dropdown admin menu
-    8. Click on "Harvest CSV data"
-    9. Direct link is: http://inherownright.org/csv_harvests
-    10. Use the "Choose File" button to select the CSV downloaded from Google Sheets
-    11. Click the "Import CSV" button. You can refresh the browser to monitor progress.
-    12. Status messages
+    1. Log in to inherownright.org using an admin account
+    2. In the top right corner, mouse over the user name to see the dropdown admin menu
+    3. Click on "Harvest CSV data"
+    4. Direct link is: http://inherownright.org/csv_harvests
+    5. Use the "Choose File" button to select the CSV downloaded from Google Sheets
+    6. Click the "Import CSV" button. You can refresh the browser to monitor progress.
+    7. Status messages
         1. Top of browser: New OAI harvest in progress; refresh page to update status below.
         2. Importing metadata
         3. Importing images from S3
         4. Re-indexing records
         5. Harvest complete 
-    13. Note that the harvest process can take some time depending on the number of records. 
-    14. For reference, in March 2022, an OAI ingest took ~15:00 to run 170 records.
-    15. If there is an upload error, an error message will display. The most common upload error is caused by the "contributing repository" name in column C not matching exactly the name in column C of the [FINAL Repositories for ingest](https://docs.google.com/spreadsheets/u/0/d/16KfF715eC28zC5hGLN-X59uiUyjrnYoHn2qzi85oxVY/edit)  spreadsheet.
-    16. If the upload is successful, you can view the resulting records by clicking the "View Records" link
+    8. Note that the harvest process can take some time depending on the number of records. 
+    9. For reference, in March 2022, an OAI ingest took ~15:00 to run 170 records.
+    10. If there is an upload error, an error message will display. The most common upload error is caused by the "contributing repository" name in column C not matching exactly the name in column C of the [FINAL Repositories for ingest](https://docs.google.com/spreadsheets/u/0/d/16KfF715eC28zC5hGLN-X59uiUyjrnYoHn2qzi85oxVY/edit)  spreadsheet.
+    11. If the upload is successful, you can view the resulting records by clicking the "View Records" link
 4. Tracking CSV harvests
-    17. A log of CSV uploads with time and date stamps is maintained on the http://inherownright.org/csv_harvests page, and you can see and download the CSVs that were uploaded by clicking on the "View CSV" link.
-    18. **The final, corrected CSVs uploaded to the website are also collected in [this Google Drive folder](https://drive.google.com/drive/folders/1UPpp1U2uYmN70t-KofvNf_5b205cCFdi?usp=sharing) as well as an S3 folder here:** s3://pacscl-production/csv_uploads/
-    19. Upload the final, corrected CSV to
-        6. [this Google Drive folder](https://drive.google.com/drive/folders/1UPpp1U2uYmN70t-KofvNf_5b205cCFdi?usp=sharing)
-        7. AWS S3 folder here: s3://pacscl-production/csv_uploads/ 
+    1. A log of CSV uploads with time and date stamps is maintained on the http://inherownright.org/csv_harvests page, and you can see and download the CSVs that were uploaded by clicking on the "View CSV" link.
+    2. The final, corrected CSVs uploaded to the website are also collected in [this Google Drive folder](https://drive.google.com/drive/folders/1UPpp1U2uYmN70t-KofvNf_5b205cCFdi?usp=sharing) as well as an S3 folder here:** s3://pacscl-production/csv_uploads/
+    3. Upload the final, corrected CSV to
+        1. [this Google Drive folder](https://drive.google.com/drive/folders/1UPpp1U2uYmN70t-KofvNf_5b205cCFdi?usp=sharing)
+        2. AWS S3 folder here: s3://pacscl-production/csv_uploads/ 
 5. Re-upload of edited CSVs
-    20. If errors are found in the records ingested via CSV harvest, you will need to make the appropriate corrections and re-upload. Create a duplicate of the "for upload" subsheet, re-name it with the current date, make the corrections, and save as CSV and re-upload as above.
+    1. If errors are found in the records ingested via CSV harvest, you will need to make the appropriate corrections and re-upload. Create a duplicate of the "for upload" subsheet, re-name it with the current date, make the corrections, and save as CSV and re-upload as above.
 
 
 #### Adding and ingesting content from new repositories
@@ -311,7 +308,7 @@ To add or update collection-level records in the InHOR system:
 4. Click on "Import Record collections"
 5. Direct link is: [http://inherownright.org/import_record_collections](http://inherownright.org/import_record_collections)
 6. Click "Choose file," select the csv you downloaded, and click "Import CSV"
-9. Once imported, all records in database may have to be re-indexed to incorporate matching changes.
+7. Once imported, all records in database may have to be re-indexed to incorporate matching changes.
 
 
 ### Transcription
@@ -362,39 +359,32 @@ When records are harvested via OAI or CSV for the first time, it is fairly commo
 * Click on "Manage images"
     1. Direct link is: [http://inherownright.org/process_images](http://inherownright.org/process_images)
 * Click on "Records with missing images" button to generate and automatically download a csv of all records currently missing images.
-    2. Column A is the "id" (randomly-assigned, back-end InHOR identifier), Column B is the "oai_identifier" (name is misleading - it is actually just the local identifier of the record), and Column C is the "slug" (meaning the url for the record - paste the string in this column to the end of [http://inherownright.org/records/](http://inherownright.org/records/) to go to the record)
-    3. [Note that 122 of these records are collection-level records and should be disregarded as they are assigned a uniform image through a different process governing collection-level records. These collection-level records are listed here: _Missing images csv - collection-level records_
+    1. Column A is the "id" (randomly-assigned, back-end InHOR identifier), Column B is the "oai_identifier" (name is misleading - it is actually just the local identifier of the record), and Column C is the "slug" (meaning the url for the record - paste the string in this column to the end of [http://inherownright.org/records/](http://inherownright.org/records/) to go to the record)
+    2. [Note that 122 of these records are collection-level records and should be disregarded as they are assigned a uniform image through a different process governing collection-level records. These collection-level records are listed here: _Missing images csv - collection-level records_
 * Troubleshooting tips:
-    4. First check that images is present in main institutional folder on S3
-    5. Confirm that the image is set to "public" (If an image is showing a broken image picture, rather than simply being missing, it is not set to "public" on S3.)
+    1. First check that images is present in main institutional folder on S3
+    2. Confirm that the image is set to "public" (If an image is showing a broken image picture, rather than simply being missing, it is not set to "public" on S3.)
         1. Select single image or all images in folder by checking box to left of file name, then click "Actions" and go to the end of the drop-down menu to select "Make public via ACL." If the image or images are already set to public, the next screen will say "The object you've specified already has public read access enabled in the object access control list settings." If this message does not appear, continue by clicking the orange "Make public" button.
-    6. Check that file name on S3 matches local identifier in record
-        2. Ideally, this will be an exact match. Ryan has tweaked the match parameters to make them more flexible, so trailing suffixes aren't a problem. 
-        3. If the incoming local identifier has a "local:" prefix (applicable in oai-harvested records from Drexel and Trico), and/or multiple identifiers are mapped to the local identifier field, this also could be the source of the match problem
-    7. Note that dc:coverage is used in OAI harvest and dc:spacial (sic) is used in csv
-    8. If records need to be deleted, re-index after deleting
+    3. Check that file name on S3 matches local identifier in record
+        1. Ideally, this will be an exact match. Ryan has tweaked the match parameters to make them more flexible, so trailing suffixes aren't a problem. 
+        2. If the incoming local identifier has a "local:" prefix (applicable in oai-harvested records from Drexel and Trico), and/or multiple identifiers are mapped to the local identifier field, this also could be the source of the match problem
+    4. Note that dc:coverage is used in OAI harvest and dc:spacial (sic) is used in csv
+    5. If records need to be deleted, re-index after deleting
 
 
 ### Use of staging environment
 
 **Staging site:**[ http://pacscl.neomindlabs.com/](http://pacscl.neomindlabs.com/)
 
-**Development site:** [http://home.ryanfindley.com:3000](http://home.ryanfindley.com:3000)
+The developer tested and updated new code on staging and then deployed to production site. As of Summer/Fall 2021, the developer set up a faster, local, development site that replaced staging. This workflow ended with the completion of the project. The staging environment will be retained for at least another year for sandbox/testing purposes and then re-evaluated. The staging site has not mirrored production code or content since early December 2021 and therefore should be considered strictly a testing environment.
 
-
-
-* On Neomind end, they test fixes/new code on staging and then deploy to production site.
-    * As of Summer/Fall 2021, Ryan set up faster development site that has replaced staging for this purpose. We have been using the development site rather than the staging site since late August 2021 and due to its greater speed it will likely make sense to continue. 
-    * As of MG & LVT conversation 03-08-2021, MG decision is to keep staging for at least another year for sandbox/testing purposes and then re-evaluate. Cost to keep is around $15/month. Note that the staging site has not mirrored production code or content since early December 2021 and therefore should be considered strictly a testing environment.
-* By "push to production," Neomind generally means deploying fixes or changes in code to production site, or re-running tested processes. It isn't clear whether updated content has ever simply been mirrored, but this seems to not be the preferred method for sustainability and reproducibility reasons.
-* Generally, process on our end for things we can do via admin interface (csv and oai harvests, etc) has been to follow same protocol - test on staging (more recently dev) and then repeat on production.
 
 
 ## Participant instructions
 
-Public facing document: 
+Public facing document: [Workflow for project participants](https://docs.google.com/document/d/1_v3gWrc4NY0LrGLdoYhlDQbe_e-qeEGnkATVXKti0P8/edit)
 
-**Fuller explanation of workflow **(than what is in official public-facing document above): 
+**Fuller explanation of workflow ** (than what is in official public-facing document above): 
 
 
 
@@ -403,23 +393,23 @@ Public facing document:
     2. _CSV spreadsheet_ _ingest_ - if your system is not OAI-PMH ready, use the CSV spreadsheet in Google Drive to add your metadata according to the project template
         1. Each repository using CSV ingest has its own CSV sheet. If this applies to your repository, you should have been sent a link to access it; if not, contact inhor@pacscl.org
     3. _Supplemental data ingest_
-        2. A separate CSV sheet is available for transcription ingest. Please contact inhor@pacscl.org if your repository has transcriptions available for your materials.
-1. **Prepare a single master image file** per metadata record/digital object
-    4. Reminder: We’ll utilize _a <span style="text-decoration:underline;">single</span> master or access file per digital object/metadata record_, which will represent the digital object in the InHOR system. There is no image viewer in the InHOR aggregator system. All digital objects, including multi-page objects, will be represented by a single image file and metadata record on the InHOR website, with each record linking back to its originating repository for full viewing.
-    5. File naming matters
-        3. Follow your local file naming protocols. If you don’t have a protocol, we can advise. Filenames should have a root portion that identifies the digital object according to your file naming schema, followed by a sequence reflecting the order of the files.
-        4. **A portion of the filename of the uploaded master file must contain the corresponding record’s identifier.** If your local filename does not typically include the metadata record identifier you will need to add the identifier(s) to the name of the file(s) being uploaded. This enables the system to match up file and digital object.
-2. **Upload the master images** to Amazon S3 for system ingest.
-    6. Each institution will have its own account to log in to our Amazon S3 storage system. The login information will be given to the point person. 
-        5. The first time the point person (or anyone) logs in, they will be prompted to change the password. After this, InHOR project staff will not have your login password, and it will be held by your institution.
-    7. Log in to AWS storage
-        6. Sign in at the main page [https://460822237672.signin.aws.amazon.com/console](https://460822237672.signin.aws.amazon.com/console), click S3 under the Services menu, then go to pacscl-production > images > (institutional folder) > inbox
-        7. Or, sign in at the images folder [https://s3.console.aws.amazon.com/s3/buckets/pacscl-production/images/?region=us-east-2&tab=overview](https://s3.console.aws.amazon.com/s3/buckets/pacscl-production/images/?region=us-east-2&tab=overview), then go to your institutional folder > inbox
-        8. Your access will be limited to a folder for your image files, labeled with your institution’s name. Open by clicking on the folder title. 
-    8. Upload the master images to your institution’s folder
-        9. Add a single image per record to the inbox
-        10. Click upload and a window will open where you can drag files or browse to your local files by clicking “Add files”
-        11. Once all files have been added, click “Upload” button in lower left
+        1. A separate CSV sheet is available for transcription ingest. Please contact inhor@pacscl.org if your repository has transcriptions available for your materials.
+2. **Prepare a single master image file** per metadata record/digital object
+    1. Reminder: A <span style="text-decoration:underline;">single</span> master or access file is utilized per digital object/metadata record_, which will represent the digital object in the InHOR system. There is no image viewer in the InHOR aggregator system. All digital objects, including multi-page objects, will be represented by a single image file and metadata record on the InHOR website, with each record linking back to its originating repository for full viewing.
+    2. File naming matters
+        1. Follow your local file naming protocols. If you don’t have a protocol, we can advise. Filenames should have a root portion that identifies the digital object according to your file naming schema, followed by a sequence reflecting the order of the files.
+        2. **A portion of the filename of the uploaded master file must contain the corresponding record’s identifier.** If your local filename does not typically include the metadata record identifier you will need to add the identifier(s) to the name of the file(s) being uploaded. This enables the system to match up file and digital object.
+3. **Upload the master images** to Amazon S3 for system ingest.
+    1. Each institution will have its own account to log in to our Amazon S3 storage system. The login information will be given to the point person. 
+        1. The first time the point person (or anyone) logs in, they will be prompted to change the password. After this, InHOR project staff will not have your login password, and it will be held by your institution.
+    2. Log in to AWS storage
+        1. Sign in at the main page [https://460822237672.signin.aws.amazon.com/console](https://460822237672.signin.aws.amazon.com/console), click S3 under the Services menu, then go to pacscl-production > images > (institutional folder) > inbox
+        2. Or, sign in at the images folder [https://s3.console.aws.amazon.com/s3/buckets/pacscl-production/images/?region=us-east-2&tab=overview](https://s3.console.aws.amazon.com/s3/buckets/pacscl-production/images/?region=us-east-2&tab=overview), then go to your institutional folder > inbox
+        3. Your access will be limited to a folder for your image files, labeled with your institution’s name. Open by clicking on the folder title. 
+    3. Upload the master images to your institution’s folder
+        1. Add a single image per record to the inbox
+        2. Click upload and a window will open where you can drag files or browse to your local files by clicking “Add files”
+        3. Once all files have been added, click “Upload” button in lower left
 
 
 ## Datasets
@@ -431,9 +421,9 @@ InHOR data is freely available via API: [http://inherownright.org/spotlight/data
 
 
 * Full XML dataset can be created using OAI call
-    *  [http://inherownright.org/oai?verb=ListRecords&metadataPrefix=oai_dc](http://inherownright.org/oai?verb=ListRecords&metadataPrefix=oai_dc) 
+    *  http://inherownright.org/oai?verb=ListRecords&metadataPrefix=oai_dc 
 * Full tabular dataset can be created by using OAI call in OpenRefine
-    * 
+    * [Step-by-step instructions for loading OAI data into OpenRefine](https://docs.google.com/document/d/1aJW7NOpz2WEgz0utr3k6SteQ-8Sw_wsIlMja2at9Tiw/edit)
 * Full dataset has been uploaded to [GitHub InHOR dataset repo](https://github.com/InHerOwnRight/InHOR-Dataset) as .xml and .csv files as of 03/23/2022–tabular version is very lightly cleaned in terms of streamlining column headers and slightly reordering columns, but otherwise unedited, and xml file is exactly what oai call returned. 
 
 Dataset schema notes
@@ -537,28 +527,27 @@ Tips and known issues:
 ## 5-year Work Plan (2022-2027)
 
 
-
 * PACSCL 2022 budget includes maintenance for the In Her Own Right system as presented to the PACSCL Sustainability working group.
-    * Maintenance includes:
-        1. System software upgrades
-        2. Basic troubleshooting of current system status
-        3. Content growth
-            1. OAI harvests
-            2. CSV ingests
-            3. Troubleshooting new content
-            4. Onboarding new contributors
+  * Maintenance includes:
+    * System software upgrades
+    * Basic troubleshooting of current system status
+    * Content growth
+      * OAI harvests
+      * CSV ingests
+      * Troubleshooting new content
+      * Onboarding new contributors
 * Administration
     * Tech Soup annual administrative fee for use of AWS credits (PACSCL manages)
     * Budget
-        4. Neomind/vendor maintenance
-        5. AWS costs
-        6. Tech Soup fee
+      * Neomind/vendor maintenance
+      * AWS costs
+      * Tech Soup fee
 * Current project team will continue to promote content
 * Current project team will meet quarterly to review
     * State of the system
     * User analytics
     * Promotional efforts
     * Future initiatives
-* Expectations for adding content will be determined in first twelve months of post-production period.
+ * Expectations for adding content will be determined in first twelve months of post-production period.
 
 
