@@ -99,11 +99,8 @@ This documentation is also available on the wiki of the project’s GitHub repos
 * Image will be moved to “Failed Inbox” folder, and system will automatically attempt to re-process next time "Process images" button is pressed.
     * To prevent repeated failures, note cause in error message, take action indicated under "Action," re-upload new file to Inbox, and either delete file in "Failed Inbox" or move it to the "Archive" folder.
     * A non-exact match can cause an error.
-* 
 
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "See Troubleshooting missing images below for additional tips"). Did you generate a TOC? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-[See Troubleshooting missing images below for additional tips](#heading=h.g4tfmmmym2ql)
+[See Troubleshooting missing images below for additional tips](wiki#troubleshooting-missing-images)
 
 
 ### Harvesting Content
